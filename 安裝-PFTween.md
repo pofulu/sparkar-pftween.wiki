@@ -8,7 +8,7 @@
 import { PFTween, Ease } from './PFTween'
 ```
 
-5. 開始使用
+5. 開始使用！點[這裡](https://github.com/pofulu/sparkar-pftween/wiki/三種使用-PFTween-的方式)看三種基本使用方式
 
 
 ## 透過 `npm` 安裝 
