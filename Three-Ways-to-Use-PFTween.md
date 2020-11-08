@@ -1,4 +1,3 @@
-# Three Ways to Use PFTween
 ## One-Time Usage Animation
 
 ```javascript
