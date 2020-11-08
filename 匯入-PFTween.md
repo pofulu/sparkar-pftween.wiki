@@ -1,4 +1,4 @@
-![index.png](https://i.imgur.com/HX7W5gD.png)
+![index.png](https://i.imgur.com/OblRJ59.png)
 
 ## 通常匯入方法
 1. 下載 [PFTween.js](https://raw.githubusercontent.com/pofulu/sparkar-pftween/master/PFTween.js)，可以右鍵點擊另存新檔來下載
