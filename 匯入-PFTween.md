@@ -12,7 +12,7 @@ import { PFTween, Ease } from './PFTween'
 
 
 ## 透過 `npm` 安裝 
-如果你有使用 Webpack 等等編譯工具，你可以透過 `npm` 或是 `yarn` 來安裝
+如果你有使用 [webpack](https://github.com/ashleymarkfletcher/spark-ar-boilerplate) 之類的編譯工具，可以透過 `npm` 或是 `yarn` 來安裝
 
 ```sh
 npm -i sparkar-pftween
