@@ -1,7 +1,7 @@
-# 中文說明
+## 中文說明
 - [三種使用 PFTween 的方式](https://github.com/pofulu/sparkar-pftween/wiki/三種使用-PFTween-的方式)
 - [串聯、並聯動畫 Clip](https://github.com/pofulu/sparkar-pftween/wiki/串聯、並聯動畫-Clip)
 
 
-# English
+## English
 - [Three Ways to Use PFTween](https://github.com/pofulu/sparkar-pftween/wiki/Three-Ways-to-Use-PFTween)
