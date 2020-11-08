@@ -15,7 +15,7 @@ const moveY = new PFTween(0, 1, 1000).bind(v => plane0.transform.y = v.scalar).a
 ## Promise Animation
 
 ```javascript
-const moveY = new PFTween(0, 1, 1000).bind(v => plane0.transform.y = v.scalar).clip;
+const moveY = new PFTween(0, 1, 1000).bind(v => plane0.transform.x = v.scalar).clip;
 const moveX = new PFTween(0, 1, 1000).bind(v => plane0.transform.y = v.scalar).clip;   
 moveY().then(moveX);
 
